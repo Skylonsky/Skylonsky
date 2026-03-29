@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./Cover.png" alt="Cover" width="100%"/>
+  <img src="./Cover.jpg" alt="Cover" width="100%"/>
 </p>
